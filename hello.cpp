@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(){
-	printf("hello world");
-	printf("hello work")`;	
+	scanf("%d",&a);
+	printf("%d",a);
 	return 0;
 }
